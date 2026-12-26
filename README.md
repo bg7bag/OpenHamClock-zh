@@ -36,7 +36,9 @@ CQ、QSO、DX、FT8、DMR、APRS 等业余无线电通用缩写保留英文，�
 
 ## 术语表与出处
 
-`GLOSSARY.md` 只收本汉化实际涉及的术语。原则：每条译法要有出处——官方文件、题库、已出版译著、知名站点或已有软件汉化中谁曾经这么翻过；找不到出处的标「无出处，待定」。
+`GLOSSARY.md` 只收本汉化实际涉及的术语。这份翻译有一部分是我自己翻的。不确定的术语，我逐条查出处：法规、题库、已出版译著里谁曾经这么翻。查不到出处的，术语表里标暂定。不瞎猜。
+
+Part of this translation is my own work. For terms I was not sure about, I checked where each rendering had been used before — in regulations, question banks and published translations. Where I found no source, the glossary marks it provisional. I did not guess.
 
 使用本术语表或引用本翻译，请注明出处 BG7BAG（bg7bag.com）。
 If you use this glossary or quote this translation, please credit BG7BAG (bg7bag.com).
